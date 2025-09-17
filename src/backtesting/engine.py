@@ -9,6 +9,12 @@ from dataclasses import dataclass
 
 from ..strategies.base_strategy import BaseStrategy, SignalType, PositionType, Trade
 from ..utils.helpers import print_success, print_warning, print_error, print_info, format_number, format_percentage
+# Phase 1 Enhanced Execution Import
+try:
+    from .enhanced_execution import SimpleEnhancedBacktest
+except ImportError:
+    SimpleEnhancedBacktest = None
+
 from .metrics import PerformanceMetrics
 
 
@@ -463,3 +469,62 @@ class BacktestingEngine:
 #    print(f"Win Rate: {results['win_rate']:.2f}%")
 # 4. Includes comprehensive risk management and position sizing
 # 5. Ready for integration with the performance metrics system
+    
+    def run_enhanced_backtest(self, strategy, data: pd.DataFrame, 
+                             use_enhanced_execution: bool = True) -> Dict[str, Any]:
+        """Enhanced backtest method with Phase 1 improvements."""
+        if use_enhanced_execution and SimpleEnhancedBacktest is not None:
+            print("Running enhanced backtest with realistic execution...")
+            
+            # Generate signals using your existing strategy  
+            try:
+                enriched_data = strategy.add_technical_indicators(data.copy())
+                signals_data = strategy.generate_signals(enriched_data)
+                
+                # Extract just Date and signal columns
+                if 'signal' in signals_data.columns:
+                    signals_df = signals_data[['Date', 'signal']].copy()
+                else:
+                    signals_df = pd.DataFrame({
+                        'Date': data['Date'],
+                        'signal': 0  # Default to no signal
+                    })
+                
+                # Run enhanced backtest
+                enhanced_backtest = SimpleEnhancedBacktest(
+                    initial_capital=self.config.initial_capital
+                )
+                
+                results = enhanced_backtest.run_backtest(signals_df, data)
+                
+                # Add compatibility fields for your existing reporting
+                results.update({
+                    'strategy_name': getattr(strategy, 'name', 'Unknown'),
+                    'strategy_parameters': getattr(strategy, 'parameters', {}),
+                    'config': self.config,
+                    'trades': results.get('fills', []),
+                    'daily_returns': [],
+                    'drawdown_curve': [],
+                    'winning_trades': len([f for f in results.get('fills', []) if f.get('side') == 'SELL']),
+                    'losing_trades': 0,
+                    'win_rate': 0.0,
+                    'total_commission': sum(f.get('commission', 0) for f in results.get('fills', [])),
+                    'total_slippage': sum(f.get('slippage', 0) for f in results.get('fills', [])),
+                    'risk_breach': False,
+                    'trading_halted': False,
+                    'halt_reason': ""
+                })
+                
+                print(f"Enhanced backtest completed: {results.get('total_fills', 0)} fills, "
+                      f"{results.get('total_return_pct', 0):.2f}% return")
+                
+                return results
+                
+            except Exception as e:
+                print(f"Enhanced backtest failed ({str(e)}), falling back to original...")
+                return self.run_backtest(strategy, data)
+        else:
+            if SimpleEnhancedBacktest is None:
+                print("Enhanced execution not available, using original engine...")
+            # Fall back to original method
+            return self.run_backtest(strategy, data)
