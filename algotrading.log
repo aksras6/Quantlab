@@ -1,0 +1,208 @@
+2025-09-17 14:23:16,464 - src.data.downloader - INFO - Downloading AAPL (1d) - Attempt 1
+2025-09-17 14:23:18,081 - src.data.downloader - INFO - Successfully downloaded 500 records for AAPL
+2025-09-17 14:23:18,353 - src.data.downloader - INFO - Downloading MSFT (1d) - Attempt 1
+2025-09-17 14:23:18,640 - src.data.downloader - INFO - Successfully downloaded 500 records for MSFT
+2025-09-17 14:23:18,745 - src.data.downloader - INFO - Downloading GOOGL (1d) - Attempt 1
+2025-09-17 14:23:18,996 - src.data.downloader - INFO - Successfully downloaded 500 records for GOOGL
+2025-09-17 14:23:19,101 - src.data.downloader - INFO - Downloading TSLA (1d) - Attempt 1
+2025-09-17 14:23:19,379 - src.data.downloader - INFO - Successfully downloaded 501 records for TSLA
+2025-09-17 14:23:19,485 - src.data.downloader - INFO - Downloading AMZN (1d) - Attempt 1
+2025-09-17 14:23:19,659 - src.data.downloader - INFO - Successfully downloaded 501 records for AMZN
+2025-09-17 14:23:19,765 - src.data.downloader - INFO - Downloading NVDA (1d) - Attempt 1
+2025-09-17 14:23:20,044 - src.data.downloader - INFO - Successfully downloaded 501 records for NVDA
+2025-09-17 14:23:20,148 - src.data.downloader - INFO - Downloading META (1d) - Attempt 1
+2025-09-17 14:23:20,382 - src.data.downloader - INFO - Successfully downloaded 500 records for META
+2025-09-17 14:23:20,487 - src.data.downloader - INFO - Downloading NFLX (1d) - Attempt 1
+2025-09-17 14:23:20,660 - src.data.downloader - INFO - Successfully downloaded 500 records for NFLX
+2025-09-17 14:23:20,765 - src.data.downloader - INFO - Downloading SPY (1d) - Attempt 1
+2025-09-17 14:23:21,043 - src.data.downloader - INFO - Successfully downloaded 500 records for SPY
+2025-09-17 14:23:21,149 - src.data.downloader - INFO - Downloading QQQ (1d) - Attempt 1
+2025-09-17 14:23:21,411 - src.data.downloader - INFO - Successfully downloaded 500 records for QQQ
+2025-09-17 14:23:21,665 - src.data.downloader - INFO - Downloading AAPL (1h) - Attempt 1
+2025-09-17 14:23:22,123 - src.data.downloader - INFO - Successfully downloaded 3487 records for AAPL
+2025-09-17 14:23:22,231 - src.data.downloader - INFO - Downloading MSFT (1h) - Attempt 1
+2025-09-17 14:23:22,669 - src.data.downloader - INFO - Successfully downloaded 3487 records for MSFT
+2025-09-17 14:23:22,776 - src.data.downloader - INFO - Downloading GOOGL (1h) - Attempt 1
+2025-09-17 14:23:23,205 - src.data.downloader - INFO - Successfully downloaded 3487 records for GOOGL
+2025-09-17 14:23:23,313 - src.data.downloader - INFO - Downloading TSLA (1h) - Attempt 1
+2025-09-17 14:23:23,768 - src.data.downloader - INFO - Successfully downloaded 3487 records for TSLA
+2025-09-17 14:23:23,875 - src.data.downloader - INFO - Downloading AMZN (1h) - Attempt 1
+2025-09-17 14:23:24,315 - src.data.downloader - INFO - Successfully downloaded 3487 records for AMZN
+2025-09-17 14:23:24,423 - src.data.downloader - INFO - Downloading NVDA (1h) - Attempt 1
+2025-09-17 14:23:25,255 - src.data.downloader - INFO - Successfully downloaded 3487 records for NVDA
+2025-09-17 14:23:25,363 - src.data.downloader - INFO - Downloading META (1h) - Attempt 1
+2025-09-17 14:23:25,800 - src.data.downloader - INFO - Successfully downloaded 3487 records for META
+2025-09-17 14:23:25,907 - src.data.downloader - INFO - Downloading NFLX (1h) - Attempt 1
+2025-09-17 14:23:26,361 - src.data.downloader - INFO - Successfully downloaded 3487 records for NFLX
+2025-09-17 14:23:26,471 - src.data.downloader - INFO - Downloading SPY (1h) - Attempt 1
+2025-09-17 14:23:26,951 - src.data.downloader - INFO - Successfully downloaded 3487 records for SPY
+2025-09-17 14:23:27,059 - src.data.downloader - INFO - Downloading QQQ (1h) - Attempt 1
+2025-09-17 14:23:27,516 - src.data.downloader - INFO - Successfully downloaded 3487 records for QQQ
+2025-09-17 14:23:27,630 - src.data.downloader - INFO - Downloading AAPL (30m) - Attempt 1
+2025-09-17 14:23:28,342 - yfinance - ERROR - $AAPL: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011008 and endTime=1758083008. The requested range must be within the last 60 days.")
+2025-09-17 14:23:28,345 - src.data.downloader - WARNING - No data returned for AAPL
+2025-09-17 14:23:28,447 - src.data.downloader - INFO - Downloading MSFT (30m) - Attempt 1
+2025-09-17 14:23:29,386 - yfinance - ERROR - $MSFT: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011009 and endTime=1758083009. The requested range must be within the last 60 days.")
+2025-09-17 14:23:29,389 - src.data.downloader - WARNING - No data returned for MSFT
+2025-09-17 14:23:29,492 - src.data.downloader - INFO - Downloading GOOGL (30m) - Attempt 1
+2025-09-17 14:23:30,055 - yfinance - ERROR - $GOOGL: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011009 and endTime=1758083009. The requested range must be within the last 60 days.")
+2025-09-17 14:23:30,057 - src.data.downloader - WARNING - No data returned for GOOGL
+2025-09-17 14:23:30,160 - src.data.downloader - INFO - Downloading TSLA (30m) - Attempt 1
+2025-09-17 14:23:30,781 - yfinance - ERROR - $TSLA: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011010 and endTime=1758083010. The requested range must be within the last 60 days.")
+2025-09-17 14:23:30,783 - src.data.downloader - WARNING - No data returned for TSLA
+2025-09-17 14:23:30,886 - src.data.downloader - INFO - Downloading AMZN (30m) - Attempt 1
+2025-09-17 14:23:31,432 - yfinance - ERROR - $AMZN: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011011 and endTime=1758083011. The requested range must be within the last 60 days.")
+2025-09-17 14:23:31,435 - src.data.downloader - WARNING - No data returned for AMZN
+2025-09-17 14:23:31,538 - src.data.downloader - INFO - Downloading NVDA (30m) - Attempt 1
+2025-09-17 14:23:32,050 - yfinance - ERROR - $NVDA: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011012 and endTime=1758083012. The requested range must be within the last 60 days.")
+2025-09-17 14:23:32,053 - src.data.downloader - WARNING - No data returned for NVDA
+2025-09-17 14:23:32,156 - src.data.downloader - INFO - Downloading META (30m) - Attempt 1
+2025-09-17 14:23:32,669 - yfinance - ERROR - $META: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011012 and endTime=1758083012. The requested range must be within the last 60 days.")
+2025-09-17 14:23:32,670 - src.data.downloader - WARNING - No data returned for META
+2025-09-17 14:23:32,772 - src.data.downloader - INFO - Downloading NFLX (30m) - Attempt 1
+2025-09-17 14:23:33,291 - yfinance - ERROR - $NFLX: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011013 and endTime=1758083013. The requested range must be within the last 60 days.")
+2025-09-17 14:23:33,292 - src.data.downloader - WARNING - No data returned for NFLX
+2025-09-17 14:23:33,394 - src.data.downloader - INFO - Downloading SPY (30m) - Attempt 1
+2025-09-17 14:23:34,108 - yfinance - ERROR - $SPY: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011014 and endTime=1758083014. The requested range must be within the last 60 days.")
+2025-09-17 14:23:34,109 - src.data.downloader - WARNING - No data returned for SPY
+2025-09-17 14:23:34,211 - src.data.downloader - INFO - Downloading QQQ (30m) - Attempt 1
+2025-09-17 14:23:34,892 - yfinance - ERROR - $QQQ: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011014 and endTime=1758083014. The requested range must be within the last 60 days.")
+2025-09-17 14:23:34,893 - src.data.downloader - WARNING - No data returned for QQQ
+2025-09-17 14:23:34,995 - src.data.downloader - INFO - Downloading AAPL (15m) - Attempt 1
+2025-09-17 14:23:35,514 - yfinance - ERROR - $AAPL: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011015 and endTime=1758083015. The requested range must be within the last 60 days.")
+2025-09-17 14:23:35,514 - src.data.downloader - WARNING - No data returned for AAPL
+2025-09-17 14:23:35,616 - src.data.downloader - INFO - Downloading MSFT (15m) - Attempt 1
+2025-09-17 14:23:36,505 - yfinance - ERROR - $MSFT: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011016 and endTime=1758083016. The requested range must be within the last 60 days.")
+2025-09-17 14:23:36,506 - src.data.downloader - WARNING - No data returned for MSFT
+2025-09-17 14:23:36,607 - src.data.downloader - INFO - Downloading GOOGL (15m) - Attempt 1
+2025-09-17 14:23:37,153 - yfinance - ERROR - $GOOGL: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011017 and endTime=1758083017. The requested range must be within the last 60 days.")
+2025-09-17 14:23:37,154 - src.data.downloader - WARNING - No data returned for GOOGL
+2025-09-17 14:23:37,257 - src.data.downloader - INFO - Downloading TSLA (15m) - Attempt 1
+2025-09-17 14:23:37,782 - yfinance - ERROR - $TSLA: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011017 and endTime=1758083017. The requested range must be within the last 60 days.")
+2025-09-17 14:23:37,783 - src.data.downloader - WARNING - No data returned for TSLA
+2025-09-17 14:23:37,885 - src.data.downloader - INFO - Downloading AMZN (15m) - Attempt 1
+2025-09-17 14:23:38,408 - yfinance - ERROR - $AMZN: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011018 and endTime=1758083018. The requested range must be within the last 60 days.")
+2025-09-17 14:23:38,410 - src.data.downloader - WARNING - No data returned for AMZN
+2025-09-17 14:23:38,513 - src.data.downloader - INFO - Downloading NVDA (15m) - Attempt 1
+2025-09-17 14:23:39,032 - yfinance - ERROR - $NVDA: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011018 and endTime=1758083018. The requested range must be within the last 60 days.")
+2025-09-17 14:23:39,033 - src.data.downloader - WARNING - No data returned for NVDA
+2025-09-17 14:23:39,135 - src.data.downloader - INFO - Downloading META (15m) - Attempt 1
+2025-09-17 14:23:39,655 - yfinance - ERROR - $META: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011019 and endTime=1758083019. The requested range must be within the last 60 days.")
+2025-09-17 14:23:39,657 - src.data.downloader - WARNING - No data returned for META
+2025-09-17 14:23:39,760 - src.data.downloader - INFO - Downloading NFLX (15m) - Attempt 1
+2025-09-17 14:23:40,281 - yfinance - ERROR - $NFLX: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011020 and endTime=1758083020. The requested range must be within the last 60 days.")
+2025-09-17 14:23:40,286 - src.data.downloader - WARNING - No data returned for NFLX
+2025-09-17 14:23:40,390 - src.data.downloader - INFO - Downloading SPY (15m) - Attempt 1
+2025-09-17 14:23:40,918 - yfinance - ERROR - $SPY: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011020 and endTime=1758083020. The requested range must be within the last 60 days.")
+2025-09-17 14:23:40,919 - src.data.downloader - WARNING - No data returned for SPY
+2025-09-17 14:23:41,021 - src.data.downloader - INFO - Downloading QQQ (15m) - Attempt 1
+2025-09-17 14:23:41,574 - yfinance - ERROR - $QQQ: possibly delisted; no price data found  (period=2y) (Yahoo error = "15m data not available for startTime=1695011021 and endTime=1758083021. The requested range must be within the last 60 days.")
+2025-09-17 14:23:41,577 - src.data.downloader - WARNING - No data returned for QQQ
+2025-09-17 14:23:41,681 - src.data.downloader - INFO - Downloading AAPL (5m) - Attempt 1
+2025-09-17 14:23:42,191 - yfinance - ERROR - $AAPL: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011022 and endTime=1758083022. The requested range must be within the last 60 days.")
+2025-09-17 14:23:42,192 - src.data.downloader - WARNING - No data returned for AAPL
+2025-09-17 14:23:42,294 - src.data.downloader - INFO - Downloading MSFT (5m) - Attempt 1
+2025-09-17 14:23:42,864 - yfinance - ERROR - $MSFT: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011022 and endTime=1758083022. The requested range must be within the last 60 days.")
+2025-09-17 14:23:42,866 - src.data.downloader - WARNING - No data returned for MSFT
+2025-09-17 14:23:42,969 - src.data.downloader - INFO - Downloading GOOGL (5m) - Attempt 1
+2025-09-17 14:23:43,483 - yfinance - ERROR - $GOOGL: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011023 and endTime=1758083023. The requested range must be within the last 60 days.")
+2025-09-17 14:23:43,486 - src.data.downloader - WARNING - No data returned for GOOGL
+2025-09-17 14:23:43,589 - src.data.downloader - INFO - Downloading TSLA (5m) - Attempt 1
+2025-09-17 14:23:44,304 - yfinance - ERROR - $TSLA: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011024 and endTime=1758083024. The requested range must be within the last 60 days.")
+2025-09-17 14:23:44,307 - src.data.downloader - WARNING - No data returned for TSLA
+2025-09-17 14:23:44,409 - src.data.downloader - INFO - Downloading AMZN (5m) - Attempt 1
+2025-09-17 14:23:44,928 - yfinance - ERROR - $AMZN: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011024 and endTime=1758083024. The requested range must be within the last 60 days.")
+2025-09-17 14:23:44,930 - src.data.downloader - WARNING - No data returned for AMZN
+2025-09-17 14:23:45,033 - src.data.downloader - INFO - Downloading NVDA (5m) - Attempt 1
+2025-09-17 14:23:45,653 - yfinance - ERROR - $NVDA: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011025 and endTime=1758083025. The requested range must be within the last 60 days.")
+2025-09-17 14:23:45,654 - src.data.downloader - WARNING - No data returned for NVDA
+2025-09-17 14:23:45,757 - src.data.downloader - INFO - Downloading META (5m) - Attempt 1
+2025-09-17 14:23:46,291 - yfinance - ERROR - $META: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011026 and endTime=1758083026. The requested range must be within the last 60 days.")
+2025-09-17 14:23:46,292 - src.data.downloader - WARNING - No data returned for META
+2025-09-17 14:23:46,394 - src.data.downloader - INFO - Downloading NFLX (5m) - Attempt 1
+2025-09-17 14:23:46,924 - yfinance - ERROR - $NFLX: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011026 and endTime=1758083026. The requested range must be within the last 60 days.")
+2025-09-17 14:23:46,925 - src.data.downloader - WARNING - No data returned for NFLX
+2025-09-17 14:23:47,027 - src.data.downloader - INFO - Downloading SPY (5m) - Attempt 1
+2025-09-17 14:23:47,538 - yfinance - ERROR - $SPY: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011027 and endTime=1758083027. The requested range must be within the last 60 days.")
+2025-09-17 14:23:47,539 - src.data.downloader - WARNING - No data returned for SPY
+2025-09-17 14:23:47,640 - src.data.downloader - INFO - Downloading QQQ (5m) - Attempt 1
+2025-09-17 14:23:48,169 - yfinance - ERROR - $QQQ: possibly delisted; no price data found  (period=2y) (Yahoo error = "5m data not available for startTime=1695011028 and endTime=1758083028. The requested range must be within the last 60 days.")
+2025-09-17 14:23:48,171 - src.data.downloader - WARNING - No data returned for QQQ
+2025-09-17 14:23:48,273 - src.data.downloader - INFO - Downloading AAPL (1m) - Attempt 1
+2025-09-17 14:23:48,805 - yfinance - ERROR - $AAPL: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011028 and endTime=1758083028. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:48,807 - src.data.downloader - WARNING - No data returned for AAPL
+2025-09-17 14:23:48,910 - src.data.downloader - INFO - Downloading MSFT (1m) - Attempt 1
+2025-09-17 14:23:49,445 - yfinance - ERROR - $MSFT: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011029 and endTime=1758083029. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:49,447 - src.data.downloader - WARNING - No data returned for MSFT
+2025-09-17 14:23:49,549 - src.data.downloader - INFO - Downloading GOOGL (1m) - Attempt 1
+2025-09-17 14:23:50,057 - yfinance - ERROR - $GOOGL: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011030 and endTime=1758083030. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:50,060 - src.data.downloader - WARNING - No data returned for GOOGL
+2025-09-17 14:23:50,163 - src.data.downloader - INFO - Downloading TSLA (1m) - Attempt 1
+2025-09-17 14:23:50,746 - yfinance - ERROR - $TSLA: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011030 and endTime=1758083030. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:50,748 - src.data.downloader - WARNING - No data returned for TSLA
+2025-09-17 14:23:50,852 - src.data.downloader - INFO - Downloading AMZN (1m) - Attempt 1
+2025-09-17 14:23:51,729 - yfinance - ERROR - $AMZN: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011031 and endTime=1758083031. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:51,733 - src.data.downloader - WARNING - No data returned for AMZN
+2025-09-17 14:23:51,837 - src.data.downloader - INFO - Downloading NVDA (1m) - Attempt 1
+2025-09-17 14:23:52,796 - yfinance - ERROR - $NVDA: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011032 and endTime=1758083032. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:52,799 - src.data.downloader - WARNING - No data returned for NVDA
+2025-09-17 14:23:52,903 - src.data.downloader - INFO - Downloading META (1m) - Attempt 1
+2025-09-17 14:23:53,602 - yfinance - ERROR - $META: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011033 and endTime=1758083033. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:53,603 - src.data.downloader - WARNING - No data returned for META
+2025-09-17 14:23:53,705 - src.data.downloader - INFO - Downloading NFLX (1m) - Attempt 1
+2025-09-17 14:23:54,234 - yfinance - ERROR - $NFLX: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011034 and endTime=1758083034. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:54,235 - src.data.downloader - WARNING - No data returned for NFLX
+2025-09-17 14:23:54,339 - src.data.downloader - INFO - Downloading SPY (1m) - Attempt 1
+2025-09-17 14:23:54,870 - yfinance - ERROR - $SPY: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011034 and endTime=1758083034. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:54,871 - src.data.downloader - WARNING - No data returned for SPY
+2025-09-17 14:23:54,973 - src.data.downloader - INFO - Downloading QQQ (1m) - Attempt 1
+2025-09-17 14:23:55,503 - yfinance - ERROR - $QQQ: possibly delisted; no price data found  (period=2y) (Yahoo error = "1m data not available for startTime=1695011035 and endTime=1758083035. Only 8 days worth of 1m granularity data are allowed to be fetched per request.")
+2025-09-17 14:23:55,504 - src.data.downloader - WARNING - No data returned for QQQ
+2025-09-17 15:07:03,557 - src.data.downloader - INFO - Downloading AAPL (1d) - Attempt 1
+2025-09-17 15:07:04,424 - src.data.downloader - INFO - Successfully downloaded 249 records for AAPL
+2025-09-17 15:07:04,425 - src.backtesting.engine - INFO - Backtesting engine initialized
+2025-09-17 15:07:04,426 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover initialized with parameters: {'fast_period': 10, 'slow_period': 20, 'ma_type': 'SMA', 'position_size_pct': 0.95, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1}
+2025-09-17 15:07:04,426 - src.strategies.strategy_registry - INFO - Created strategy instance: MovingAverageCrossover
+2025-09-17 15:07:04,427 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover reset
+2025-09-17 15:07:04,604 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Generated 14 signals for MovingAverageCrossover
+2025-09-17 15:07:04,708 - src.strategies.base_strategy.RSIStrategy - INFO - Strategy RSIStrategy initialized with parameters: {'rsi_period': 14, 'oversold_level': 30, 'overbought_level': 70, 'position_size_pct': 0.9, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1, 'rsi_smoothing': 1}
+2025-09-17 15:07:04,709 - src.strategies.strategy_registry - INFO - Created strategy instance: RSIStrategy
+2025-09-17 15:07:04,709 - src.strategies.base_strategy.RSIStrategy - INFO - Strategy RSIStrategy reset
+2025-09-17 15:07:04,840 - src.strategies.base_strategy.RSIStrategy - INFO - Generated 16 RSI signals
+2025-09-17 15:07:04,860 - src.backtesting.engine - INFO - Executed LONG trade: 134 shares of AAPL @ $222.53
+2025-09-17 15:07:04,867 - src.backtesting.engine - INFO - Closed positions: Strategy Exit
+2025-09-17 15:07:04,869 - src.backtesting.engine - INFO - Executed SHORT trade: 756 shares of AAPL @ $233.98
+2025-09-17 15:07:04,891 - src.strategies.base_strategy.BollingerBandsBreakout - INFO - Strategy BollingerBandsBreakout initialized with parameters: {'bb_period': 20, 'bb_std_dev': 2.0, 'position_size_pct': 0.85, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1, 'squeeze_threshold': 0.02}
+2025-09-17 15:07:04,892 - src.strategies.strategy_registry - INFO - Created strategy instance: BollingerBandsBreakout
+2025-09-17 15:07:04,892 - src.strategies.base_strategy.BollingerBandsBreakout - INFO - Strategy BollingerBandsBreakout reset
+2025-09-17 15:07:05,154 - src.strategies.base_strategy.BollingerBandsBreakout - INFO - Generated 11 Bollinger Bands signals
+2025-09-17 15:07:05,166 - src.backtesting.engine - INFO - Executed SHORT trade: 135 shares of AAPL @ $220.87
+2025-09-17 16:01:54,052 - src.data.downloader - INFO - Downloading AAPL (1d) - Attempt 1
+2025-09-17 16:01:55,163 - src.data.downloader - INFO - Successfully downloaded 249 records for AAPL
+2025-09-17 16:01:55,184 - src.optimization.optimization_manager - INFO - Optimization manager initialized with results dir: optimization_results
+2025-09-17 16:01:55,185 - src.optimization.optimizer - INFO - Parameter optimizer initialized
+2025-09-17 16:01:55,186 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover initialized with parameters: {'fast_period': 10, 'slow_period': 20, 'ma_type': 'SMA', 'position_size_pct': 0.95, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1}
+2025-09-17 16:01:55,187 - src.strategies.strategy_registry - INFO - Created strategy instance: MovingAverageCrossover
+2025-09-17 16:02:11,584 - src.optimization.optimization_manager - INFO - Optimization manager initialized with results dir: optimization_results
+2025-09-17 17:43:26,346 - src.data.downloader - INFO - Downloading AAPL (1d) - Attempt 1
+2025-09-17 17:43:27,087 - src.data.downloader - INFO - Successfully downloaded 500 records for AAPL
+2025-09-17 17:43:27,088 - src.data.downloader - INFO - Downloading MSFT (1d) - Attempt 1
+2025-09-17 17:43:27,392 - src.data.downloader - INFO - Successfully downloaded 500 records for MSFT
+2025-09-17 17:43:27,397 - src.backtesting.engine - INFO - Backtesting engine initialized
+2025-09-17 17:43:27,398 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover initialized with parameters: {'fast_period': 10, 'slow_period': 20, 'ma_type': 'SMA', 'position_size_pct': 0.95, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1}
+2025-09-17 17:43:27,399 - src.strategies.strategy_registry - INFO - Created strategy instance: MovingAverageCrossover
+2025-09-17 17:43:27,400 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover reset
+2025-09-17 17:43:27,688 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Generated 26 signals for MovingAverageCrossover
+2025-09-17 17:43:27,840 - src.strategies.base_strategy.RSIStrategy - INFO - Strategy RSIStrategy initialized with parameters: {'rsi_period': 14, 'oversold_level': 30, 'overbought_level': 70, 'position_size_pct': 0.95, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1, 'rsi_smoothing': 1}
+2025-09-17 17:43:27,841 - src.strategies.strategy_registry - INFO - Created strategy instance: RSIStrategy
+2025-09-17 17:43:27,842 - src.strategies.base_strategy.RSIStrategy - INFO - Strategy RSIStrategy reset
+2025-09-17 17:43:28,052 - src.strategies.base_strategy.RSIStrategy - INFO - Generated 38 RSI signals
+2025-09-17 17:43:28,062 - src.backtesting.engine - INFO - Executed LONG trade: 118 shares of AAPL @ $168.72
+2025-09-17 17:43:28,065 - src.backtesting.engine - INFO - Executed LONG trade: 139 shares of AAPL @ $172.37
+2025-09-17 17:43:28,071 - src.backtesting.engine - INFO - Closed positions: Strategy Exit
+2025-09-17 17:43:28,073 - src.backtesting.engine - INFO - Executed SHORT trade: 564 shares of AAPL @ $183.16
+2025-09-17 17:43:28,084 - src.optimization.optimization_manager - INFO - Optimization manager initialized with results dir: optimization_results
+2025-09-17 17:43:28,086 - src.optimization.optimizer - INFO - Parameter optimizer initialized
+2025-09-17 17:43:28,087 - src.strategies.base_strategy.MovingAverageCrossover - INFO - Strategy MovingAverageCrossover initialized with parameters: {'fast_period': 10, 'slow_period': 20, 'ma_type': 'SMA', 'position_size_pct': 0.95, 'stop_loss_pct': 0.05, 'take_profit_pct': 0.1}
+2025-09-17 17:43:28,087 - src.strategies.strategy_registry - INFO - Created strategy instance: MovingAverageCrossover
+2025-09-17 17:43:56,599 - src.reporting.generator - INFO - Report generator initialized with output dir: reports

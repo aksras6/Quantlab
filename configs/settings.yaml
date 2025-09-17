@@ -1,0 +1,60 @@
+# Data Configuration
+data:
+  # Default tickers to download (you can modify this list)
+  default_tickers:
+    - "AAPL"
+    - "MSFT"
+    - "GOOGL"
+    - "TSLA"
+    - "AMZN"
+    - "NVDA"
+    - "META"
+    - "NFLX"
+    - "SPY"
+    - "QQQ"
+  
+  # Available timeframes
+  timeframes:
+    - "1d"    # Daily
+    - "1h"    # Hourly
+    - "30m"   # 30 minutes
+    - "15m"   # 15 minutes
+    - "5m"    # 5 minutes
+    - "1m"    # 1 minute
+  
+  # Default date range
+  default_period: "2y"  # 2 years of data
+  
+  # Or use specific start/end dates
+  # start_date: "2022-01-01"
+  # end_date: "2024-01-01"
+
+# Storage settings
+storage:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  parquet_dir: "data/parquet"
+  
+  # Parquet compression
+  compression: "snappy"  # Options: snappy, gzip, brotli
+
+# Download settings
+download:
+  max_retries: 3
+  retry_delay: 1  # seconds
+  batch_size: 10  # number of tickers to process at once
+  
+  # Rate limiting (to avoid being blocked)
+  delay_between_requests: 0.1  # seconds
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+# Data validation
+validation:
+  min_data_points: 50  # Minimum number of data points required
+  check_missing_data: true
+  fill_missing_method: "forward"  # forward, backward, interpolate
